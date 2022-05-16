@@ -1,35 +1,52 @@
-## Camera Controls:
+## Camera Controls
  
 
 *  Left mouse + drag -> Rotate Camera
 *  Right mouse + drag -> Pan Camera
 *  Scroll Wheel -> Zoom Camera
+*  Alt -> Holding Alt while moving the camera will prevent regular mouse event (like selecting an entity)
+*  Ctrl + T -> Set the camera to a top-down view
+*  Shift + R -> Reset camera to initial position
+*  Shift + X -> If a token is selected, focus the camera on the selected token.
  
 
-## Token Interaction:
+## Entity Interaction
 
 *  Left mouse + drag -> Drag Move Token
-There is no box multiple selection but if you have multiple tokens selected and move one the others will follow with the same delta of movement/elevation
+There is no box multiple selection but if you have multiple entities selected and move one the others will follow with the same delta of movement/elevation
 While dragging, scroll wheel will change altitude (you can add shift\ctrl modifiers for granular changes)
 Default +\-5 elevation, shift +\-1, control +\-0.1
 *  Shift + Click -> Select multiple
-*  Ctrl + Mouse Wheel -> Rotate currently controlled tokens
-*  Ctrl + Click (on empty spot) -> Deselect all tokens
-*  F -> If collision is enabled, hold F while dragging to "Fly" and ignore the collision
+*  Ctrl + Mouse Wheel -> Rotate currently controlled entities
+*  Ctrl + Click (on empty spot) -> Deselect all entities
+*  F -> If you manually changed the Elevation of an entity, you can tap F to re-enable ground snapping.
  
-Standard foundry interactions work (Left click to select, right click for HUD, Double left for sheet, Double right for config\target)
+Standard foundry interactions work (Left click to select, right click for HUD, Double left for sheet/config, Double right for config/target)
 
 ## Measured Template
 
-*  F -> When placing moves the second point of the template into free mode allowing to change it's elevation with mouse wheel
-*  Ctrl + Mouse Wheel -> After a template is place with a template selected to rotate it
 *  Mouse Wheel -> When in template preview (dnd5e when casting a spell) to rotate the template
+*  Scroll Wheel -> While Placing a template, unsnap the second point and place it manually
+*  F -> Re-enable snapping
  
 
 ## Pings
 
-*  Shift + Q -> Ping and move the camera
+*  Shift + Q -> Ping and focus the camera
 *  Shift + E -> Ping Location
+
+## Tile Editor
+
+While in the Tiles Controls you can press this button (<img src="https://user-images.githubusercontent.com/1346839/168572221-30096c29-07d9-476f-876e-bac3e4f84589.png" width="24" height="24"/>) to display a GM only chat message with a quick controls reference.
+
+With one or more tiles selected:
+
+*  Ctrl + S : Scale
+*  
+*  
+*  
+*  
+*  
 
 ## Rebinding
 
