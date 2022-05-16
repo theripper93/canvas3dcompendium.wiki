@@ -49,6 +49,9 @@ game.Levels3DPreview.playTokenAnimation(canvas.tokens.controlled, "twirl", {repe
 
 If you don't want to dig into the scripting aspect, the module [Automated Animations](https://foundryvtt.com/packages/autoanimations) provides a graphical interface to setup 3D Canvas Particle Effects.
 
+![image](https://user-images.githubusercontent.com/1346839/168579424-7dd2436b-7503-46f4-8ea5-ff9a0925d610.png)
+
+
 ## Creating an Effect
 
 First create a `Script Macro`, then to start creating your effect simply call
