@@ -31,8 +31,6 @@ Now that you are setup with all the modules you need let's get into 3D.
 As a GM you can enable 3D on any map by pressing the **Toggle 3D Mode** button (<img src="https://user-images.githubusercontent.com/1346839/168565538-5f408c18-6055-4eb4-9a17-91fb3a247976.png" width="24" height="24"/>) located under the **Token Controls** (<img src="https://user-images.githubusercontent.com/1346839/168566514-2e40d1ae-9965-4eef-a102-b7b69403efdc.png" width="24" height="24"/>)
 You can try this in your existing maps, enabling 3D Mode will not make any changes to your original 2D Scene!
 
-### Making a simple scene.
-
 Now that you are familiar with enabling the 3D Mode, Let's make a simple 3D Scene.
 
 1. Create a new Scene
