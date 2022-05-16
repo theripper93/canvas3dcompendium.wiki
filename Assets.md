@@ -1,6 +1,10 @@
 # 3D Canvas Compendium
 This module includes some premade maps and tokens, the list of 3d tokens is continuously updated, you can get it [HERE](https://github.com/theripper93/canvas3dcompendium)
 
+# Heroforge
+
+By using the 3D Portraits Module, you can import your purchased 3D Minis from [Heroforge](https://www.heroforge.com/). Heroforge also offers a 15$ a month subscription service that lets you use all the PRO customization and includes 5 Minis Purchases per month.
+
 # Terrains
 You can find plenty of free terrains here: https://sketchfab.com/search?q=tag%3Aterrain&sort_by=-likeCount&type=models
 
