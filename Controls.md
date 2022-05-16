@@ -42,11 +42,15 @@ While in the Tiles Controls you can press this button (<img src="https://user-im
 With one or more tiles selected:
 
 *  Ctrl + S : Scale
-*  
-*  
-*  
-*  
-*  
+*  Ctrl + Q : Width
+*  Ctrl + W : Height
+*  Ctrl + D : Tilt X
+*  Ctrl + F : Tilt Y
+*  Ctrl + E : Gap
+*  Ctrl + R : Internal Scale
+*  Ctrl + T : Cycle Fill Mode
+
+Scroll Wheel to increase\decrease values while the keyboard shortcuts are pressed
 
 ## Rebinding
 
