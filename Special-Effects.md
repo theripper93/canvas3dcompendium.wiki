@@ -1,8 +1,51 @@
 # Token Animations
 
+## Start an animation through the UI
+
+You can access the Token Aimations by Right clicking your token to open the Token Hud, you will see a Magic Wand icon on the right, click it to open the availeble animations. Clicking on an animation will play the animation for all clients. Some animations might not work if the token is Prone or Defeated.
+
+## Start animation with macros
+
+To play an animation with a macro, first create a script macro, then use the following commands to play your desired animation.
+
+```js
+game.Levels3DPreview.playTokenAnimation(tokens, animationId, options)
+```
+
+### tokens
+
+This parameter can be a single token object, an array of token objects, a single token ID or an array of token IDs, the animation will play on all these targets.
+
+### animationId
+
+The identifier for the animation, you can find all the animation IDs by typing `game.Levels3DPreview.CONFIG.tokenAnimations` in the console and hitting Enter.
+
+### Options
+
+This is optional, an object containing additional parameters
+
+```js
+{
+  repeats: 1, // How many times you want the animation to play
+  resetTime: milliseconds, // Force the time that the animation takes to reset to the original position once it ends
+}
+```
+
+### Example Macro
+
+This macro will play the Twirl animation, 3 Times, on all Selected Tokens
+
+```js
+game.Levels3DPreview.playTokenAnimation(canvas.tokens.controlled, "twirl", {repeats: 3})
+```
+
 # Particle System
 
-3D Canvas includes a particle system meant for spell effects, the system is highly customizable but also very simple to use for basic projectiles
+3D Canvas includes a particle system meant for spell effects, the system is highly customizable but also very simple to use for basic projectiles.
+
+## No Scripting usage
+
+If you don't want to dig into the scripting aspect, the module [Automated Animations](https://foundryvtt.com/packages/autoanimations) provides a graphical interface to setup 3D Canvas Particle Effects.
 
 ## Creating an Effect
 
@@ -61,11 +104,6 @@ new Particle3D(type)
 
 The `.start()` method takes no arguments and will simply start the effect. After using this method you should **NOT** interact with the `Particle3D` anymore. Use the returned ID instead if you wish to stop the effect, see the `Stopping an Effect` section below.
 If you wish you can call `.start(false)` to only play the effect locally.
-
-
-## Adding Properties & Behaviours
-
-### Check the [Properties & Behaviours Documentation](https://github.com/theripper93/canvas3dcompendium/blob/master/wiki/ParticleSystemProps.md)
 
 ## Stopping an Effect
 
@@ -287,8 +325,6 @@ new Particle3D("p")
 ```
 
 # Particles Properties & Behaviours
-[Back to main page](https://github.com/theripper93/canvas3dcompendium/blob/master/wiki/ParticleSystem.md)
-
 We can now add properties to the effect in any order to alter it's appearance
 
 ### `.alpha(start,end)`
