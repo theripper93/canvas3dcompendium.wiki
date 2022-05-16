@@ -26,3 +26,17 @@ The constant stream of particle on lights can be performance heavy depending on 
 ## Disable Shadow Casting on lights
 
 If you enabled shadow casting on some lights, consider disabling it as it's very performance heavy.
+
+## Optimize 3D Models
+
+If you are using 3D Models with very large file sizes or very complex geometries, consider optimizing those models.
+
+To do so:
+
+* Download and Install Blender
+* In Blender press "A" followed by the "Delete" key to clear the scene of placeholder objects
+* Import the model
+* Click File > Export > Gltf
+* In the window that opens, under File Format, chose "GLTF Binary"
+* Under the Geometry options, enable "Compression" and set "Images" to "JPEG"
+* Save the File
