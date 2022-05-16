@@ -1,6 +1,6 @@
 # 3D File Formats
 
-You can use glb, gltf and fbx files, other formats can be easly converted, Blender is suggested to perform this operation.
+You can use **glb**, **gltf **and **fbx **files, other formats can be easly converted, Blender is suggested to perform this operation.
 
 # 2D File Formats
 
