@@ -1,5 +1,5 @@
 # 3D Canvas Compendium
-This module includes some premade maps and tokens and a vast collection of 3D Tiles, the list of 3d tokens is continuously updated, you can get it [HERE](https://github.com/theripper93/canvas3dcompendium)
+This module includes some premade maps and tokens and a vast collection of 3D Tiles, the assets included are continuously updated, you can get it [HERE](https://github.com/theripper93/canvas3dcompendium)
 
 # Heroforge
 
