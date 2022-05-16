@@ -17,6 +17,7 @@ While dragging, scroll wheel will change altitude (you can add shift\ctrl modifi
 Default +\-5 elevation, shift +\-1, control +\-0.1
 *  **Shift + Click** -> Select multiple
 *  **Ctrl + Mouse Wheel** -> Rotate currently controlled entities
+*  **Click (on empty spot)** -> Deselect all entities (GM Only)
 *  **Ctrl + Click (on empty spot)** -> Deselect all entities
 *  **F** -> If you manually changed the Elevation of an entity, you can tap F to re-enable ground snapping.
  
