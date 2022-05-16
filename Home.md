@@ -28,4 +28,16 @@ The following modules are not strictly required but all provide enhancements to 
 
 Now that you are setup with all the modules you need let's get into 3D.
 
-As a GM you can enable 3D on any map by pressing the Toggle 3D Mode button (<img src="https://user-images.githubusercontent.com/1346839/168565538-5f408c18-6055-4eb4-9a17-91fb3a247976.png" width="24" height="24"/>)
+As a GM you can enable 3D on any map by pressing the **Toggle 3D Mode** button (<img src="https://user-images.githubusercontent.com/1346839/168565538-5f408c18-6055-4eb4-9a17-91fb3a247976.png" width="24" height="24"/>) located under the **Token Controls** (<img src="https://user-images.githubusercontent.com/1346839/168566514-2e40d1ae-9965-4eef-a102-b7b69403efdc.png" width="24" height="24"/>)
+You can try this in your existing maps, enabling 3D Mode will not make any changes to your original 2D Scene!
+
+### Making a simple scene.
+
+Now that you are familiar with enabling the 3D Mode, Let's make a simple 3D Scene.
+
+1. Create a new Scene
+2. In the Scene Configuration, in the 3D Tab, enable "Enable for Players" and "Enable 3D on Load" and on in the bottom "Use 3D Geometry for Sight Calculations" and Save the scene configuration.
+3. Download a 3D Model to use as map (Let's use [THIS](https://sketchfab.com/3d-models/arena-game-level-design-2af935c72b0d4e758ef5ad376d0dba32) model for this example) - Chose the GLTF format.
+4. Extract the whole downloaded folder and copy (or upload if on remote hosting) the extracted "arena_-_game_level_design" folder to your Foundry VTT user data (at the moment it's not possible to upload 3D Models directly in Foundry, but this should be possible with V10).
+5. In your newly created scene, from the regular 2D Mode, let's create a Tile that takes up the whole scene size. In the 3D Tab of the tile configuration, select the "scene.gltf" file inside the folder you extracted and copied.
+6. Enable 3D Mode, drag some tokens from the sidebar to the scene and start playing in 3D!
