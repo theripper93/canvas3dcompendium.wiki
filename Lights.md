@@ -1,6 +1,6 @@
 ## Creating a light
 
-To create a light, simply go to the light layer and drag & drop to create a light, all the standard foundry interactions are the same.
+To create a light, simply go to the light layer and drag to create a light, all the standard foundry interactions are the same.
 
 ## Particle Effects
 
