@@ -16,5 +16,5 @@ Skyboxes by Zachery “skiingpenguins” Slocum: https://opengameart.org/content
 Model Converter: https://products.aspose.app/3d/conversion/fbx-to-gltf
 Model Editor: https://threejs.org/editor/
 
-# Other:
+# Other
 Sketchfab has tons of free 3d assets that you can download already in the correct format: https://sketchfab.com/
