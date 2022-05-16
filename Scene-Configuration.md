@@ -66,3 +66,19 @@ Set the weather or effect for the scene, you can have up of 2 effects at the sam
 ## Visibility
 
 ### Render Walls
+Whether or not to display the 2d Canvas Walls in the 3D Mode
+
+### Render Doors
+Whether or not to display walls marked as Doors
+
+### Render Tiles
+Whether or not to display Tiles
+
+### Render Scene Lights
+Whether or not to display Lights
+
+### Mirror Levels Tile Visibility
+If enabled 3D Canvas will mirror the Levels tiles visibility, this option is required if you want to make a multilevel 3D Map where floors above tokens disappear automatically for easier navigation.
+
+### Use 3D Geometry for sight calculations
+Instead of mirroring the 2D Canvas token visibility, use the 3D Geometry of the scene. This means that if you simply load a 3D Model into the scene, it's geometry will be used to block token visibility, meaning you do not need to wall the scene and it will "just work". This setting also applies to Volumetric Templates Autotargeting and 3D Cover Calculations.
