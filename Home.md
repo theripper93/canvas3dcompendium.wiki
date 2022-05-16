@@ -27,4 +27,4 @@ The following modules are not strictly required but all provide enhancements to 
 ## Your First 3D Scene
 
 Now that you are setup with all the modules you need let's get into 3D.
-As a GM you can enable 3D on any map by pressing the Toggle 3D Mode button (<img src="https://user-images.githubusercontent.com/1346839/168565538-5f408c18-6055-4eb4-9a17-91fb3a247976.png" width="32" height="32"/>)
+As a GM you can enable 3D on any map by pressing the Toggle 3D Mode button (<img src="https://user-images.githubusercontent.com/1346839/168565538-5f408c18-6055-4eb4-9a17-91fb3a247976.png" width="16" height="16"/>)
