@@ -2,7 +2,7 @@ Welcome to the 3D Canvas Wiki, here you will find all the information you need t
 
 # [Getting Started - A Quickstart Guide](https://github.com/theripper93/canvas3dcompendium/wiki/Getting-Started)
 
-## Table of Contents
+# Table of Contents
 Here you can find the contents of this wiki, with short descriptions to help you navigate.
 
 ### Assets and 3D Models
