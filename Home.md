@@ -15,3 +15,28 @@ A list of which 2D and 3D file formats supported by 3D Canvas
 
 ### [PBR Materials](https://github.com/theripper93/canvas3dcompendium/wiki/PBR-Materials)
 How to use PBR materials in 3D Canvas.
+
+## Scene setup
+
+### [Scene Configuration](https://github.com/theripper93/canvas3dcompendium/wiki/Scene-Configuration)
+### [Building a map with tiles](https://github.com/theripper93/canvas3dcompendium/wiki/Tiles#tile-editor)
+### [Building a Multlevel Map](https://github.com/theripper93/canvas3dcompendium/wiki/Tiles#making-a-multilevel-3d-map)
+
+## Setting up 3D Entities
+
+### [Lights](https://github.com/theripper93/canvas3dcompendium/wiki/Lights)
+### [Measured Templates](https://github.com/theripper93/canvas3dcompendium/wiki/Measured-Templates)
+### [Tiles](https://github.com/theripper93/canvas3dcompendium/wiki/Tiles)
+### [Tokens](https://github.com/theripper93/canvas3dcompendium/wiki/Tokens)
+
+## Special Effects
+
+### [Token Animations](https://github.com/theripper93/canvas3dcompendium/wiki/Special-Effects#token-animations)
+### [Weather](https://github.com/theripper93/canvas3dcompendium/wiki/Special-Effects#weather)
+### [Spell Effects](https://github.com/theripper93/canvas3dcompendium/wiki/Special-Effects#particle-system)
+
+## Other information
+
+### [Vision & Sight](https://github.com/theripper93/canvas3dcompendium/wiki/Vision-&-Sight)
+### [Fog of War](https://github.com/theripper93/canvas3dcompendium/wiki/Fog-of-War)
+### [Video Tutorials](https://github.com/theripper93/canvas3dcompendium/wiki/Video-Tutorials)
