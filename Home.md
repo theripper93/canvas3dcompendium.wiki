@@ -5,7 +5,6 @@ Welcome to the 3D Canvas Wiki, here you will find all the information you need t
 ## Required Modules
 The following modules are all required for 3D Canvas to function, you must install them or you will not be able to enable 3D Canvas:
 
-* [3D Canvas Compendium](https://theripper93.com/#/module/canvas3dcompendium): **Higly Recomended**, this module contains assets that you can use in 3D Canvas, such as 3D Tiles, Skyboxes, HDRIs and Miniatures.
 * [Lib Wrapper](https://foundryvtt.com/packages/lib-wrapper): Library module for multi module interaction
 * [Socketlib](https://foundryvtt.com/packages/socketlib): Library module for sending commands between clients
 * [Wall Height](https://foundryvtt.com/packages/wall-height): To handle wall size
@@ -15,6 +14,7 @@ The following modules are all required for 3D Canvas to function, you must insta
 ## Recomended Modules
 The following modules are not strictly required but all provide enhancements to the 3D Experience:
 
+* [3D Canvas Compendium](https://theripper93.com/#/module/canvas3dcompendium): **Higly Recomended**, this module contains assets that you can use in 3D Canvas, such as 3D Tiles, Skyboxes, HDRIs and Miniatures.
 * [Levels - Automatic Cover Calculator](https://theripper93.com/#/module/levelsautocover): With this module you will be able to calculate cover in 3D, the module is customizable and compatible with all systems.
 * [Levels - Volumetric Templates](https://theripper93.com/#/module/levelsvolumetrictemplates): This module will automatically target in 3D when you place a template (AoE) calculating spheres, cones etc...
 * [3D Portraits](https://theripper93.com/#/module/three-actor-portrait): With this module you can have 3D Portraits on your sheets, Import HeroForge miniatures both in portraits and as tokens on the board and enable 3D Models previews in the filepicker (if you have Filepicker+)
