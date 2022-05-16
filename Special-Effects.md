@@ -41,6 +41,10 @@ This macro will play the Twirl animation, 3 Times, on all Selected Tokens
 game.Levels3DPreview.playTokenAnimation(canvas.tokens.controlled, "twirl", {repeats: 3})
 ```
 
+# Weather
+
+You can set the Weather of your 3D Scene in the 3D Tab of the scene configuration under the "Particles" Section.
+
 # Particle System
 
 3D Canvas includes a particle system meant for spell effects, the system is highly customizable but also very simple to use for basic projectiles.
