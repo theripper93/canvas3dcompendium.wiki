@@ -35,3 +35,5 @@ Now that you are familiar with enabling the 3D Mode, Let's make a simple 3D Scen
 4. Extract the whole downloaded folder and copy (or upload if on remote hosting) the extracted "arena_-_game_level_design" folder to your Foundry VTT user data (at the moment it's not possible to upload 3D Models directly in Foundry, but this should be possible with V10).
 5. In your newly created scene, from the regular 2D Mode, let's create a Tile that takes up the whole scene size. In the 3D Tab of the tile configuration, select the "scene.gltf" file inside the folder you extracted and copied.
 6. Enable 3D Mode, drag some tokens from the sidebar to the scene and start playing in 3D!
+
+Go back to the [Table of Contents](https://github.com/theripper93/canvas3dcompendium/wiki#table-of-contents) to continue your 3D Canvas learning journey!
