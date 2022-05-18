@@ -8,6 +8,7 @@
 *  **Ctrl + T** -> Set the camera to a top-down view
 *  **Shift + R** -> Reset camera to initial position
 *  **Shift + X** -> If a token is selected, focus the camera on the selected token.
+*  **WASD** -> Pan Camera (If you wish to use this feature, disabling screen space panning ni the module settings is suggested)
  
 
 ## Entity Interaction
