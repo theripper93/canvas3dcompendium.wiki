@@ -43,15 +43,11 @@ While in the Tiles Controls you can press this button (<img src="https://user-im
 With one or more tiles selected:
 
 *  **S** : Scale
-*  **Q** : Width
-*  **W** : Height
-*  **D** : Tilt X
-*  **F** : Tilt Y
-*  **E** : Gap
-*  **R** : Internal Scale
-*  **T** : Cycle Fill Mode
+*  **R** : Rotate
+*  **T** : Translate
+*  **G** : Toggle Gizmo
+*  **Q** : Cycle Fill Mode
 
-**Scroll Wheel** to increase\decrease values while the keyboard shortcuts are pressed
 
 ## Rebinding
 
