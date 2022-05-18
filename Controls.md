@@ -8,7 +8,7 @@
 *  **Ctrl + T** -> Set the camera to a top-down view
 *  **Shift + R** -> Reset camera to initial position
 *  **Shift + X** -> If a token is selected, focus the camera on the selected token.
-*  **WASD** -> Pan Camera (If you wish to use this feature, disabling screen space panning in the module settings is suggested)
+*  **WASD** -> Pan Camera
  
 
 ## Entity Interaction
@@ -42,14 +42,14 @@ While in the Tiles Controls you can press this button (<img src="https://user-im
 
 With one or more tiles selected:
 
-*  **Ctrl + S** : Scale
-*  **Ctrl + Q** : Width
-*  **Ctrl + W** : Height
-*  **Ctrl + D** : Tilt X
-*  **Ctrl + F** : Tilt Y
-*  **Ctrl + E** : Gap
-*  **Ctrl + R** : Internal Scale
-*  **Ctrl + T** : Cycle Fill Mode
+*  **S** : Scale
+*  **Q** : Width
+*  **W** : Height
+*  **D** : Tilt X
+*  **F** : Tilt Y
+*  **E** : Gap
+*  **R** : Internal Scale
+*  **T** : Cycle Fill Mode
 
 **Scroll Wheel** to increase\decrease values while the keyboard shortcuts are pressed
 
