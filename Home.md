@@ -39,6 +39,7 @@ Learn how to make a multilevel map with floors above you automatically disappear
 ### Other information
 
 * [Controls](https://github.com/theripper93/canvas3dcompendium/wiki/Controls) Learn all the useful keyboard shortcuts, did you know you could Ping?!
+* [Navigator](https://github.com/theripper93/canvas3dcompendium/wiki/Navigator) Learn how to use the Navigator to easly explore and view your scene.
 * [Performance](https://github.com/theripper93/canvas3dcompendium/wiki/Troubleshooting#performance) Learn how to optimize 3D Canvas even on lower end hardware.
 * [Issues](https://github.com/theripper93/canvas3dcompendium/wiki/Troubleshooting#issues) Basic Troubleshooting steps to solve common issues.
 * [Vision & Sight](https://github.com/theripper93/canvas3dcompendium/wiki/Vision-&-Sight) Learn how Token vision works in 3D Canvas.
