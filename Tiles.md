@@ -21,7 +21,10 @@ Once a Tile is on the scene you can select it and use the quick tile editor cont
 The 3D Tab contains all the settings to manipulate the tile manually through numbers, although most of these settings are self explanatory, we will focus on some that could be confusing:
 
 ### Block Sight/Movement
-This option tells 3D Canvas if the tile should be included in collision calculations, for example, if one of your tiles represents Water, you would need to disable this option.
+This option tells 3D Canvas if the tile should be included in collision and/or vision calculations, for example, if one of your tiles represents Water, you would need to disable both options.
+
+### Door Options
+These options behave the same as core foundry. Tile Doors also do a range check against players so they will need to be no more than 1 Square away from the door to be able to open it.
 
 ### Fill Type
 This will change how the tile is displayed:
