@@ -47,6 +47,7 @@ With one or more tiles selected:
 *  **T** : Translate
 *  **G** : Toggle Gizmo
 *  **Q** : Cycle Fill Mode
+*  **CTRL**: Hold when starting a Gizmo Transform to duplicate the currently selected tiles and leave a clone behind.
 
 
 ## Rebinding
