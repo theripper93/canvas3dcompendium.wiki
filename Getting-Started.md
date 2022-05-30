@@ -11,6 +11,7 @@ The following modules are all required for 3D Canvas to function, you must insta
 The following modules are not strictly required but all provide enhancements to the 3D Experience:
 
 * [3D Canvas Compendium](https://theripper93.com/#/module/canvas3dcompendium): **Higly Recomended**, this module contains assets that you can use in 3D Canvas, such as 3D Tiles, Skyboxes, HDRIs and Miniatures.
+* [3D Canvas Token Collection](https://github.com/theripper93/canvas3dtokencompendium): **Higly Recomended**, A collection with 1000+ Hero tokens and every DnD5e creature and more.
 * [Levels - Automatic Cover Calculator](https://theripper93.com/#/module/levelsautocover): With this module you will be able to calculate cover in 3D, the module is customizable and compatible with all systems.
 * [Levels - Volumetric Templates](https://theripper93.com/#/module/levelsvolumetrictemplates): This module will automatically target in 3D when you place a template (AoE) calculating spheres, cones etc...
 * [3D Portraits](https://theripper93.com/#/module/three-actor-portrait): With this module you can have 3D Portraits on your sheets, Import HeroForge miniatures both in portraits and as tokens on the board and enable 3D Models previews in the filepicker (if you have Filepicker+)
