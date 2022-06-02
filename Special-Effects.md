@@ -423,6 +423,18 @@ The Rate of the emitter, where particles is the amount of particles in the syste
 
 The number of times to repeat the effect
 
+### `.rotation(x,y,z)`
+
+Rotation in degrees of the particle, only used if using a 3D Model as particle
+
+### `.up(x,y,z)`
+
+A unit vector (eg .up(1,0,1) ) representing the direction of the "tip" of the model (eg, an arrow or a dagger), only used if using a 3D Model as particle
+
+### `.rotateTowards()`
+
+Instead of a projectile, do a swinging motion, only used if using a 3D Model as particle
+
 ### `.scale(min,max)`
 
 The starting and ending size in  in grid squares of a single particle. Default is (0.8,0)
