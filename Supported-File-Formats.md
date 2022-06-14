@@ -29,9 +29,9 @@ https://locationtextures.com/panoramas/
 * Click **Process** and once it's finished download them
 
 ### Preparing the files
-Now the names of the files don't match up with 3d Canvas so use a file Renamer to swap them (see below). Also remember that your prefix must match on every file (ie. name_bk, name_ft etc)
-Next you need to alter the images in an image editor like Photoshop or Gimp (trust me it will be flipped otherwise)
-All the images will need flipping horizontally. After flipping them all horizontally you will also have to rotate clockwise  just  the _up and _dn images 90 degrees.
-Now save them all down.
-You can get the file size down by changing them to jpgs (don't use much if any compression as it shows). Webp looks very compressed so I don't use it.
-That's it you now have an 8bit cube map that matches you 32 bit HDRI that will be a much smaller file size that the equivalent HDRI. Now you can use a 1k hdri to give you the lighting and reflections and use the 8bit Cube Map as the background image. 
+* Now the names of the files don't match up with 3d Canvas so use a file **Renamer** to swap them (see below). Also remember that your prefix must match on every file (ie. **name**_bk, **name**_ft etc)
+* Next you need to alter the images in an image editor like Photoshop or Gimp (trust me it will be flipped otherwise)
+**All the images** will need flipping **horizontally**. After flipping them all horizontally you will also have to **rotate clockwise**  just  the **_up** and **_dn** images 90 degrees.
+* Now save them all down.
+* You can get the file size down by changing them to jpgs (don't use much if any compression as it shows). Webp looks very compressed so I don't use it.
+* That's it you now have an 8bit cube map that matches you 32 bit HDRI that will be a much smaller file size that the equivalent HDRI. Now you can use a 1k hdri to give you the lighting and reflections and use the 8bit Cube Map as the background image. 
