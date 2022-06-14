@@ -13,6 +13,7 @@ While the Weather System supports animated file formats, the Particle Effect Sys
 While 3D Canvas supports animated webm, it's possible that your browser, or some browser extension blocks video autoplay. Because the 3D Library loads animated images differently than 2D it might bump into that block, if they don't work for you, try to switch browser or disable extensions.
 
 ## Converting a Spherical HDRI map to a Cube Map for 3d Canvas
+_a guide by `@simulacrum`_
 
 ### Find the HDRI you want to use.
 There are lots of free sites out there for example
