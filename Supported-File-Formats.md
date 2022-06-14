@@ -21,12 +21,12 @@ https://www.ihdri.com/hdri-skies-outdoor/
 https://hdrmaps.com/
 https://locationtextures.com/panoramas/ 
 
-Go here https://matheowis.github.io/HDRI-to-CubeMap/
-Upload you image. It doesn't take EXR's so you'll have to convert those to HDRI's, PNGs or JPEGS.
-Once it's uploaded it will appear in the 3D view. You can now see how the Cube map will look (It's possible to move the image by dragging on it but don't or it won't line up with your HDRI)
-Adjust the Exposure. Make it darker. The hdri lights the cube map so you will have to compensate for this, either now or in your image editor later.
-Choose Export and choose the bottom option export as Pngs choosing the size you want for the individual sides (2k is normally enough but you can try 4k if your machine can handle it or 1k if not).
-Click Process and once it's finished download them
+* Go here https://matheowis.github.io/HDRI-to-CubeMap/
+* **Upload** you image. It doesn't take EXR's so you'll have to convert those to HDRI's, PNGs or JPEGS.
+* Once it's uploaded it will appear in the 3D view. You can now see how the Cube map will look (It's possible to move the image by dragging on it but don't or it won't line up with your HDRI)
+* Adjust the **Exposure**. Make it **darker**. The hdri lights the cube map so you will have to compensate for this, either now or in your image editor later.
+* Choose **Export** and choose the **bottom** **option** export as **Pngs** choosing the size you want for the individual sides (2k is normally enough but you can try 4k if your machine can handle it or 1k if not).
+* Click **Process** and once it's finished download them
 
 ### Preparing the files
 Now the names of the files don't match up with 3d Canvas so use a file Renamer to swap them (see below). Also remember that your prefix must match on every file (ie. name_bk, name_ft etc)
