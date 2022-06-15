@@ -42,6 +42,13 @@ Now that you are familiar with enabling the 3D Mode, Let's make a simple 3D Scen
 7. Drag some tokens from the sidebar to the scene and start playing in 3D!
 
 ### What next?
-Now that you are familiar with basic 3D Canvas functionality, it's highly suggested that you install [3D Canvas Mapmaking Pack](https://theripper93.com/#/module/canvas3dcompendium) and [3D Canvas Token Collection](https://github.com/theripper93/canvas3dtokencompendium) so you have some Tiles, Tokens and Premade Scenes to play around with!
+Now that you are familiar with basic 3D Canvas functionality, it's highly suggested that you install [3D Canvas Mapmaking Pack](https://theripper93.com/#/module/canvas3dcompendium) and [3D Canvas Token Collection](https://github.com/theripper93/canvas3dtokencompendium) so you have some Tiles, Tokens and Premade Scenes to play around with! It's also suggested that you install [3D Portraits](https://theripper93.com/#/module/three-actor-portrait) and [Filepicker+](https://theripper93.com/#/module/filepicker-plus) to get 3D Previews when you hover over files!
+
+Once that is setup, you can start building your own scenes by using 3D Tiles! To get started:
+1. Create a new scene, with the same settings as above.
+2. Head to the Tiles Layer
+3. You will see a **Controller** icon, this will show you a quick reference of the Tile Builder controls, click it.
+4. Open the File Browser by clicking the Folder icon and navigate to "modules/canvas3dcompendium/assets/Tiles"
+5. Chose your preferred assets, drag n drop them onto the scene and start building!
 
 Go back to the [Table of Contents](https://github.com/theripper93/canvas3dcompendium/wiki#table-of-contents) to continue your 3D Canvas learning journey!
