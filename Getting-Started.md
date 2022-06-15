@@ -37,7 +37,7 @@ Now that you are familiar with enabling the 3D Mode, Let's make a simple 3D Scen
 2. In the Scene Configuration, in the 3D Tab, enable "**Enable for Players**" and "**Enable 3D on Load**" and on in the bottom "**Use 3D Geometry for Sight Calculations**" and Save the scene configuration.
 3. Download a 3D Model to use as map (Let's use [THIS](https://sketchfab.com/3d-models/arena-game-level-design-2af935c72b0d4e758ef5ad376d0dba32) model for this example) - Chose the **GLTF format**.
 4. Extract the whole downloaded folder and copy (or upload if on remote hosting) the extracted "arena_-_game_level_design" folder to your Foundry VTT user data (at the moment it's not possible to upload 3D Models directly in Foundry, but this should be possible with V10).
-5. In your newly created scene, enter 3D Mode and navigate to the Tiles Layer, click the Folder icon and browse to the "scene.gltf" file. Drag n Drop it onto the scene.
+5. In your newly created scene, enter 3D Mode and navigate to the Tiles Layer, click the Folder icon and browse to the "scene.gltf" file. Drag n Drop it onto the scene. **Note: If you open the File Browser while in 2D Mode it will show images instead of 3D Models!**
 6. In your compendiums, in the sidebar, locate the "3D Canvas Macro Compendium", select your tile by clicking on it (A gizmo and an orange box will appear) then run the "Fit Tile To Scene" Macro.
 7. Drag some tokens from the sidebar to the scene and start playing in 3D!
 
