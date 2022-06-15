@@ -36,6 +36,8 @@ Once that is setup, you can start building your own scenes by using 3D Tiles! To
 4. Open the File Browser by clicking the Folder icon and navigate to "modules/canvas3dcompendium/assets/Tiles"
 5. Chose your preferred assets, drag n drop them onto the scene and start building!
 
+### Recomended Modules
+
 To further enhance your 3D Canvas Experience, you can check the [Recomended Modules](https://github.com/theripper93/canvas3dcompendium/wiki/Recomended-Modules)
 
 Go back to the [Table of Contents](https://github.com/theripper93/canvas3dcompendium/wiki#table-of-contents) to continue your 3D Canvas learning journey!
