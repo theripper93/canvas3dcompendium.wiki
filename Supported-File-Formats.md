@@ -12,6 +12,17 @@ While the Weather System supports animated file formats, the Particle Effect Sys
 
 While 3D Canvas supports animated webm, it's possible that your browser, or some browser extension blocks video autoplay. Because the 3D Library loads animated images differently than 2D it might bump into that block, if they don't work for you, try to switch browser or disable extensions.
 
+## Creating Space Skies
+
+1. Generate your sky here [Space 3D](https://tools.wwwtyro.net/space-3d/index.html)
+2. Once you are happy with the result, select the resolution (1K is suggested) and download the skybox
+3. Unzip the downloaded file
+4. Head here [360Toolkit](https://360toolkit.co/convert-cubemap-to-spherical-equirectangular)
+5. Select the 6 different images (the last option with the 6 images in a 3x2 grid)
+6. Click "Chose Files" and upload the 6 images you downloaded previously
+7. After a bit you will be able to download the file. Convert to jpeg or webp if you wish.
+8. In 3D Canvas, go into Scene settings and in the HDRI field select the file you generated!
+
 ## Converting a Spherical HDRI map to a Cube Map for 3d Canvas
 _a guide by `@simulacrum`_
 
