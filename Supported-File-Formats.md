@@ -13,6 +13,7 @@ While the Weather System supports animated file formats, the Particle Effect Sys
 While 3D Canvas supports animated webm, it's possible that your browser, or some browser extension blocks video autoplay. Because the 3D Library loads animated images differently than 2D it might bump into that block, if they don't work for you, try to switch browser or disable extensions.
 
 ## Creating Space Skies
+(note that you can use this same method to convert any other cubemap)
 
 1. Generate your sky here [Space 3D](https://tools.wwwtyro.net/space-3d/index.html)
 2. Once you are happy with the result, select the resolution (1K is suggested) and download the skybox
