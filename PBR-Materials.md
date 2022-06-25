@@ -1,3 +1,13 @@
+# Material Browser
+
+If you installed the [3D Canvas Mapmaking Pack](https://theripper93.com/#/module/canvas3dcompendium), you will have access to more than 1000 Materials and the **Material Browser**
+To access the material browser simply click the **Circular **icon left of the filepicker one
+![image](https://user-images.githubusercontent.com/1346839/175772090-d7472fea-b030-4a6c-b33b-37b94d7d7de8.png)
+You will then be welcomed by the Material Browser. To apply the material simply click on the desired one. Keep in mind that if you intend to use these materials on Tokens, you need to select PBR in the material option.
+![image](https://user-images.githubusercontent.com/1346839/175772120-a10a91d1-e4f1-4294-8a1e-5c867a154b76.png)
+
+
+
 # Loading a PBR Material
 
 Tokens, walls, tiles and the scene table support PBR Materials.
