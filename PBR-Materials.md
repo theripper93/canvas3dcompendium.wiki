@@ -2,7 +2,7 @@
 
 If you installed the [3D Canvas Mapmaking Pack](https://theripper93.com/#/module/canvas3dcompendium), you will have access to more than 1000 Materials and the **Material Browser**
 
-To access the material browser simply click the **Circula** icon left of the filepicker one
+To access the material browser simply click the **Circular** icon left of the filepicker one
 
 ![image](https://user-images.githubusercontent.com/1346839/175772090-d7472fea-b030-4a6c-b33b-37b94d7d7de8.png)
 
