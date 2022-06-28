@@ -66,9 +66,9 @@ You can add metadata to your 3D Models in a way that 3D Canvas will be able to r
 3. Expand 'Custom Properties' and add them as needed (list of supported properties below)
 4. When you are done tagging all your meshes export the file as GLTF/GLB and make sure to include the custom properties in the export
 
-<img src="https://user-images.githubusercontent.com/1346839/176186820-a83dbe08-977f-48be-b6d1-c9483eb64f8f.png" width="300"/>
-<img src="https://user-images.githubusercontent.com/1346839/176186955-16c5bc6c-3d90-4560-afa7-f9d78b6a94cb.png" width="300"/>
-<img src="https://user-images.githubusercontent.com/1346839/176187286-0907bd47-e402-40b0-a466-528fc744a0a6.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/1346839/176186820-a83dbe08-977f-48be-b6d1-c9483eb64f8f.png" width="30%"/>
+<img src="https://user-images.githubusercontent.com/1346839/176186955-16c5bc6c-3d90-4560-afa7-f9d78b6a94cb.png" width="30%"/>
+<img src="https://user-images.githubusercontent.com/1346839/176187286-0907bd47-e402-40b0-a466-528fc744a0a6.png" width="30%"/>
 
 ## Supported Properties
 _The property names are case sensitive!_
