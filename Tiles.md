@@ -52,3 +52,40 @@ If you now explore the map with a token selected, you will see that Objects abov
 # Monk's Active Tile Triggers
 
 3D Canvas supports MATT click and double click events on tiles
+
+# Tagging 3D Models with Collision and Door data
+
+You can add metadata to your 3D Models in a way that 3D Canvas will be able to read it and automatically make parts of your Mesh Doors or set collision\sight blocking on submeshes separetly
+
+## How To Tag Meshes (Blender)
+
+1. Select the mesh you wish to tag
+![image](https://user-images.githubusercontent.com/1346839/176186820-a83dbe08-977f-48be-b6d1-c9483eb64f8f.png)
+2. Head to the 'Object Properties' tab and scroll to the bottom
+![image](https://user-images.githubusercontent.com/1346839/176186955-16c5bc6c-3d90-4560-afa7-f9d78b6a94cb.png)
+3. Expand 'Custom Properties' and add them as needed (list of supported properties below)
+4. When you are done tagging all your meshes export the file as GLTF/GLB and make sure to include the custom properties in the export
+![image](https://user-images.githubusercontent.com/1346839/176187286-0907bd47-e402-40b0-a466-528fc744a0a6.png)
+
+## Supported Properties
+_The property names are case sensitive!_
+
+| Property Name | Type    | Value           |
+|---------------|---------|-----------------|
+| collision     | Integer | 0/1             |
+| sight         | Integer | 0/1             |
+| isDoor        | Integer | 0/1             |
+| doorId        | String  | Any Unique Name |
+| ds            | Integer | 0/1/2           |
+
+### Collision and Sight
+
+Setting collision and sight will tell 3D Canvas whether to block these 'senses', for example you would set on solid meshes both 'collision' and 'sight' to 1, while on a window 'collision' to 1 and 'sight' to 0. If you had an ethereal wall for example, you would set both to 0 or 'collision' to 0 and 'sight' to 1.
+
+### Doors
+
+In order for 3D Canvas to recognize and process a door correctly, any door you want to tag must have 'isDoor' set to 1 and a 'doorId' of your choice (eg "Tavern_Door_A". Keep in mind that every doorId must be different (no duplicate Ids)
+
+The 'ds' property tells 3D Canvas the Door State: 0 - Open, 1 - Closed, 2 - Closed and Locked 
+
+
