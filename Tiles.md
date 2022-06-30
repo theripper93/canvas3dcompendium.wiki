@@ -73,7 +73,7 @@ _The property names are case sensitive!_
 |---------------|---------|-----------------|
 | collision     | Integer | 0/1             |
 | sight         | Integer | 0/1             |
-| isDoor        | Integer | 0/1             |
+| isDoor        | Integer | 0/1/2           |
 | doorId        | String  | Any Unique Name |
 | ds            | Integer | 0/1/2           |
 
@@ -88,5 +88,6 @@ Note: You don't need to set collision and sight on all of your meshes. If the da
 In order for 3D Canvas to recognize and process a door correctly, any door you want to tag must have 'isDoor' set to 1 and a 'doorId' of your choice (eg "Tavern_Door_A". Keep in mind that every doorId must be different (no duplicate Ids)
 
 The 'ds' property tells 3D Canvas the Door State: 0 - Open, 1 - Closed, 2 - Closed and Locked 
+The 'isDoor' property tells 3D Canvas which type of door the door is: 0 - Not a Door, 1 - Regular Door, 2 - Secret Door
 
 
