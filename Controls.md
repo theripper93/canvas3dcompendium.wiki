@@ -10,6 +10,11 @@
 *  **Shift + X** -> If a token is selected, focus the camera on the selected token.
 *  **WASD** -> Pan Camera
  
+## Game Camera
+By default, the game camera will be enabled on your scene. You can both disable it globally or on a per-scene basis. In the 3D Canvas Global settings you can adjust parameters for the Game Camera in it's specific Tab.
+This special camera mode restricts the view to the scene bounds and to specific angles\zoom levels
+
+*  Click the **Location Icon** in the scene navigation to toggle the game camera (as GM). By clicking the **?** button you can see the Game Camera Controls directly in 3D Canvas.
 
 ## Entity Interaction
 
