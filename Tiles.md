@@ -41,6 +41,21 @@ All this options will only affect the Repeat Fill Type
 ### Random Seed
 The seed used to generate the randomization, you can change this seed to some arbitrary characters if you want to re randomize the tile.
 
+### Shaders
+Tile come with options to create special effects, it's suggested that you use the included models in the `basicShapes` folder in the 3D Canvas Mapmaking Pack. Although the shaders will work on any model.
+
+ * **Water**: The water shader will create a wave effect on the 3D Geometry.
+ * **Distortion**: The distortion effect will create a "Lava" like effect on the geometry.
+ * **Wind**: Will create wind motion, this will work very well with the included grass and tree assets!
+ * **Triplanar Mapping**: Will project the texture in a way that prevents stretching, goes very well with the Terrain option.
+ * **Grid**: Will create a grid projection on the Tile.
+
+### Terrain
+This option will let you create a randomly generated terrain with some customization options, it's suggested that you use the included models in the `basicShapes` folder in the 3D Canvas Mapmaking Pack.
+
+### Heightmap
+Selecting a black an white image in this slot will transform the geometry of the tile depending on the intensity oof the black color. Fully black means high terrain, while fully white is lower ground
+
 ## Making a Multilevel 3D Map
 
 **IMPORTANT**: For this to work, first enable the "**Mirror Levels Tile Visibility**" in the 3D Tab in your Scene Configuration.
