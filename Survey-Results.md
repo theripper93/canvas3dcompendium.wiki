@@ -1,4 +1,4 @@
-# Poll Results from an initial 3D Canvas survey (2.0)
+# Survey Results from 3D Canvas 2.0
 
 ![image](https://user-images.githubusercontent.com/1346839/179636987-479b8294-669b-48ff-b073-4f10fa65e4e3.png)
 ![image](https://user-images.githubusercontent.com/1346839/179637001-7d4437b3-dc4d-4465-9d88-622f70baa323.png)
